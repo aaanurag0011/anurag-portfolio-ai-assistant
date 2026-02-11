@@ -1,0 +1,122 @@
+ABOUT ANURAG BHARDWAJ
+
+This file contains personal, professional, and career-oriented information about Anurag Bhardwaj.
+It is intended to be used by a Retrieval-Augmented Generation (RAG) chatbot to answer questions
+about background, interests, mindset, and career goals.
+
+---
+
+BASIC INTRODUCTION:
+My name is Anurag Bhardwaj. I am a Backend Engineer with a strong focus on Python-based backend
+development and AI-enabled systems. I currently work in a product-based startup environment where
+I build production APIs, backend automation systems, and LLM-integrated solutions.
+
+I am based in Mumbai, India, and I am pursuing a Bachelor of Science in Data Science alongside
+my professional work.
+
+---
+
+PROFESSIONAL IDENTITY:
+I identify primarily as a backend engineer rather than a pure data scientist or researcher.
+My strengths lie in designing reliable backend systems, building clean APIs, integrating AI
+capabilities into real-world products, and solving practical engineering problems.
+
+I enjoy working close to production systems, where code quality, reliability, and maintainability
+matter more than experimentation or academic research.
+
+---
+
+ENGINEERING MINDSET:
+I approach problems with a system-oriented mindset. I focus on:
+- Understanding business workflows before writing code
+- Designing APIs that are predictable and easy to maintain
+- Adding strong validation and error handling
+- Avoiding over-engineering unless scale demands it
+- Using AI as a practical tool, not as a black box
+
+I prefer clarity and simplicity over complex abstractions.
+
+---
+
+TECHNICAL INTERESTS:
+My primary technical interests include:
+- Backend system design
+- REST API architecture
+- Asynchronous and background processing
+- Document automation systems
+- AI-powered backend platforms
+- Retrieval-Augmented Generation (RAG) systems
+- LLM integrations for real-world use cases
+- Data pipelines and validation-heavy systems
+
+I am particularly interested in how LLMs can be integrated safely and reliably into backend
+applications without sacrificing system stability or cost efficiency.
+
+---
+
+WORK EXPERIENCE SUMMARY:
+I have hands-on experience building production-grade backend systems using Python, Flask, and
+FastAPI. My work includes:
+- Developing large sets of REST APIs
+- Automating financial and document workflows
+- Integrating OCR and LLM pipelines
+- Deploying services using Docker and cloud platforms
+- Collaborating with cross-functional teams
+
+Most of my experience comes from startup environments where ownership, responsibility, and
+end-to-end thinking are required.
+
+---
+
+LEARNING APPROACH:
+I learn best by building real systems rather than memorizing concepts. I prefer:
+- Understanding why something works
+- Connecting new concepts to practical use cases
+- Learning through debugging, failure, and iteration
+
+I focus on long-term understanding rather than short-term exam preparation or rote learning.
+
+---
+
+CAREER GOALS:
+My short-term goal is to grow as a strong backend engineer who can independently design,
+build, and maintain scalable backend systems.
+
+My long-term goal is to work on AI-backed platforms where backend engineering and intelligent
+automation intersect, such as:
+- AI-powered SaaS products
+- Developer platforms
+- Backend-heavy AI tools
+- Infrastructure supporting intelligent applications
+
+I aim to deepen my skills in system design, backend architecture, and production-level AI
+integration.
+
+---
+
+WORK VALUES:
+I value:
+- Clean and readable code
+- Ownership and accountability
+- Clear communication
+- Learning-oriented environments
+- Practical problem solving
+
+I prefer teams where engineering decisions are driven by clarity, trade-offs, and long-term
+maintainability.
+
+---
+
+NOTICE PERIOD:
+My current notice period is 2 months. It is negotiable depending on the opportunity.
+
+---
+
+USAGE GUIDELINES FOR LLM:
+This file should be used to answer questions such as:
+- "Tell me about yourself"
+- "What kind of engineer are you?"
+- "What are your interests and goals?"
+- "How do you approach backend and AI work?"
+
+The LLM should not assume personal details or motivations beyond what is written here.

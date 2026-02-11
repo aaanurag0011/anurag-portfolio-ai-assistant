@@ -1,0 +1,117 @@
+WORK EXPERIENCE KNOWLEDGE BASE
+
+This document contains detailed professional experience of Anurag Bhardwaj.
+It is intended for use in a Retrieval-Augmented Generation (RAG) chatbot to answer
+questions related to job roles, responsibilities, real-world work, and impact.
+
+---
+
+CURRENT ROLE:
+Python & AI/ML Developer / Backend Engineer
+
+COMPANY:
+Bizlem Private Limited
+
+COMPANY TYPE:
+Product-based startup
+
+DURATION:
+Approximately 8+ months
+
+LOCATION:
+India
+
+---
+
+ROLE SUMMARY:
+At Bizlem Private Limited, I work as a backend-focused engineer responsible for building,
+maintaining, and scaling Python-based backend systems. My role involves designing REST APIs,
+automating business workflows, integrating AI/LLM pipelines, and deploying backend services
+to cloud environments.
+
+I work close to production systems and handle end-to-end backend responsibilities, from
+requirement understanding to deployment and maintenance.
+
+---
+
+DAY-TO-DAY RESPONSIBILITIES:
+
+Backend Development:
+- Designed and developed scalable backend services using Python, Flask, and FastAPI.
+- Built and maintained 50+ RESTful APIs used in production systems.
+- Implemented request validation, structured error handling, and consistent API responses.
+- Designed APIs to support complex workflows such as financial automation and document processing.
+
+Data Handling:
+- Worked extensively with MongoDB and PostgreSQL for structured and semi-structured data.
+- Built data processing pipelines using Pandas and NumPy.
+- Ensured data integrity through validation rules and controlled schema evolution.
+- Handled bulk data operations and real-time synchronization.
+
+AI & LLM Integration:
+- Integrated GPT-4 and other LLM APIs into backend systems for intelligent automation.
+- Built LLM-driven pipelines for data extraction, document processing, and decision support.
+- Used LangChain for prompt orchestration, structured outputs, and error handling.
+- Focused on cost-aware and reliable LLM usage in production environments.
+
+OCR & Document Automation:
+- Designed OCR pipelines using Google Vision API.
+- Applied image preprocessing techniques using OpenCV to improve OCR accuracy.
+- Automated document workflows including field replacement, validation, and formatting.
+- Built systems for generating PDF and Word documents dynamically.
+
+System Design & Reliability:
+- Designed backend systems with scalability and maintainability in mind.
+- Implemented background processing for long-running tasks.
+- Used Redis and task queues for async execution where required.
+- Ensured high system reliability with minimal downtime.
+
+Deployment & Infrastructure:
+- Containerized backend services using Docker.
+- Deployed services on AWS infrastructure including EC2, S3, and Lambda.
+- Worked with CI/CD pipelines to automate builds and deployments.
+- Managed environment configurations and secrets securely.
+
+Collaboration & Ownership:
+- Worked closely with frontend developers, product managers, and operations teams.
+- Translated business requirements into technical backend solutions.
+- Took ownership of backend modules from development to production.
+- Participated in debugging, incident resolution, and system improvements.
+
+---
+
+KEY PROJECT CONTRIBUTIONS:
+During my tenure, I worked on and contributed significantly to:
+- Budget Automation & Financial Management System
+- AI-Powered Document Processing & KYC Verification System
+- Smart Form Automation workflows
+- Backend APIs supporting enterprise document and financial systems
+
+---
+
+IMPACT & RESULTS:
+- Reduced manual business workflows by up to 80% through automation.
+- Achieved 95%+ accuracy in AI-powered document data extraction systems.
+- Delivered reliable backend systems with uptime close to 99%.
+- Improved operational efficiency for internal and client-facing products.
+
+---
+
+ENGINEERING APPROACH AT WORK:
+- Prefer clean, readable, and maintainable code.
+- Focus on correctness and validation over quick hacks.
+- Design APIs with long-term maintainability in mind.
+- Treat AI as a system component, not a magic solution.
+- Prioritize production reliability over experimental complexity.
+
+---
+
+USAGE GUIDELINES FOR LLM:
+This file should be used to answer questions such as:
+- "What work experience do you have?"
+- "What did you do in your current role?"
+- "What backend responsibilities have you handled?"
+- "How have you used AI or LLMs at work?"
+- "What kind of systems have you built professionally?"
+
+The LLM should not invent job roles, companies, or responsibilities beyond what is written here.

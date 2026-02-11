@@ -1,0 +1,237 @@
+NAME:
+Anurag Bhardwaj
+
+LOCATION:
+Mumbai, Maharashtra, India (400072)
+
+CONTACT:
+Phone: +91 9372695231
+Email: anuragofficial1001@gmail.com
+GitHub: https://github.com/aaanurag0011
+LinkedIn: Available on resume
+
+CURRENT ROLE:
+Backend Engineer / Python & AI Backend Developer
+
+PROFESSIONAL SUMMARY:
+I am a Backend Engineer with strong hands-on experience in building production-grade Python APIs and AI-enabled backend systems. I have worked at a product-based startup where I designed and developed RESTful services, background processing pipelines, document automation workflows, and LLM-powered features. My core strengths include backend architecture, API reliability, database design, and integrating AI models such as GPT-4 into real-world applications.
+
+I specialize in Python, Flask, FastAPI, and backend system design, with practical experience deploying scalable services using Docker and cloud platforms. I enjoy working close to production problems such as performance optimization, data validation, automation, and system reliability.
+
+---
+
+EDUCATION:
+Bachelor of Science in Data Science (2022–2025)
+Vidyalankar School of Information Technology, Vadala, Mumbai
+
+Higher Secondary Education – Science (PCM + Computer Science) (2020–2022)
+Bunt's Sangha's S.M. Shetty College of Science, Powai, Mumbai
+
+Secondary School (2020)
+Sinhgad Spring Dale School and Junior College, Chandivali, Mumbai
+
+---
+
+TECHNICAL SKILLS:
+
+Programming Languages:
+Python, SQL, JavaScript, Spark, R
+
+Backend & API Frameworks:
+Flask, FastAPI, Django
+REST APIs, GraphQL
+Authentication, validation, error handling
+
+Databases:
+PostgreSQL, MySQL
+MongoDB
+Redis
+Vector Databases: Qdrant, FAISS, Pinecone
+
+AI / ML / LLM Stack:
+OpenAI API (GPT-4)
+LangChain, LlamaIndex
+Hugging Face
+PyTorch, TensorFlow
+OCR: Google Vision API
+NLP, RAG pipelines
+Embedding-based search and retrieval
+
+Data & ML:
+Supervised and Unsupervised Learning
+Regression, Classification
+Feature engineering
+Model evaluation
+
+DevOps & Deployment:
+Docker
+Kubernetes (basic)
+GitHub Actions (CI/CD)
+Linux server administration
+Nginx, Apache
+
+Cloud Platforms:
+AWS: EC2, S3, Lambda, SageMaker
+GCP: BigQuery, Vertex AI
+Azure ML (basic exposure)
+
+Tools & Utilities:
+Git, Postman
+Jupyter Lab, VS Code, Anaconda
+Pandas, NumPy
+Tableau, Power BI, Apache Superset
+Microsoft Excel
+
+Frontend (basic):
+HTML, CSS
+JavaScript
+Tailwind CSS
+
+---
+
+PROFESSIONAL EXPERIENCE:
+
+Python & AI/ML Developer – Bizlem Private Limited
+Duration: ~8+ months
+Company Type: Product-based startup
+
+Responsibilities and Work:
+- Designed and developed scalable backend systems using Python, Flask, and FastAPI.
+- Built and maintained 50+ production REST APIs for data processing, financial workflows, and internal system integrations.
+- Implemented robust validation, structured error handling, and authentication mechanisms.
+- Designed backend workflows for document automation, KYC verification, and financial reporting systems.
+- Integrated LLM-based pipelines using GPT-4 and LangChain for intelligent data extraction and automation.
+- Built OCR pipelines using Google Vision API combined with AI-based post-processing.
+- Engineered data pipelines using Pandas, NumPy, MongoDB, and PostgreSQL.
+- Automated deployments using Docker and AWS services.
+- Worked with S3 and MinIO for scalable document storage.
+- Maintained system reliability and uptime close to 99%.
+- Collaborated with frontend, product, and operations teams to deliver production-ready systems.
+
+Key Impact:
+- Reduced manual financial processing work by ~80%.
+- Achieved 95%+ accuracy in document data extraction pipelines.
+- Delivered AI-backed automation systems that significantly improved business efficiency.
+
+---
+
+INTERNSHIPS:
+
+Machine Learning Intern – Unified Mentor
+- Worked on disease prediction systems (heart, lung, thyroid, liver).
+- Built regression and classification models for price prediction and image classification.
+- Used Python, pandas, NumPy, and scikit-learn for model development.
+
+Data Science Intern – Bharat Intern
+- Collected, cleaned, and preprocessed datasets from multiple sources.
+- Applied statistical and machine learning techniques to extract insights.
+- Built predictive models and visualized results using Matplotlib, Seaborn, and Tableau.
+
+---
+
+MAJOR PROJECTS:
+
+1) Budget Automation & Financial Management System
+Tech Stack: Python, Flask, MongoDB, JavaScript, Tailwind CSS
+
+Description:
+- Built a full-stack financial automation platform for L&T Realty.
+- Streamlined financial operations across 25+ departments including Capex, Sales, Marketing, Construction, and Revenue.
+- Implemented role-based access control and automated calculations.
+- Developed 50+ REST APIs to generate P&L statements, cash flow projections, and real-time reports.
+- Automated Excel workflows using OpenPyXL and Pandas with professional formatting.
+- Designed hierarchical data navigation (Company → Project → Tower).
+- Managed structured JSON-based data exchange across 1000+ records per department.
+
+Impact:
+- Reduced manual financial effort by ~80%.
+- Improved reporting speed and data accuracy significantly.
+
+---
+
+2) AI-Powered Document Processing & KYC Verification System (Smart Form)
+Tech Stack: Python, GPT-4, LangChain, Google Vision API, OpenCV, AWS, MongoDB
+
+Description:
+- Built an OCR + AI pipeline for automated KYC document classification and extraction.
+- Processed Aadhaar, PAN, licenses, and utility bills.
+- Used OpenCV for image preprocessing (rotation, noise reduction, enhancement).
+- Integrated LangChain with custom prompt engineering for structured output.
+- Implemented document generation using python-docx, pyhtml2pdf, and xlsx-evaluate.
+- Enabled multi-format exports (PDF, Word).
+- Deployed microservices on AWS with scalable storage and search.
+
+Impact:
+- Achieved 95%+ extraction accuracy.
+- Enabled intelligent document search across 1000+ records.
+
+---
+
+3) Project Idea Recommendation System
+Tech Stack: Python, NLP, Web Scraping, Flask, React
+
+Description:
+- Built a recommendation engine for suggesting project ideas.
+- Inputs include category, difficulty level, tech stack, and goals.
+- Used NLP techniques and cosine similarity for relevance scoring.
+- Implemented ML-based ranking for dynamic recommendations.
+- Achieved ~60% recommendation accuracy.
+
+---
+
+4) Formula 1 Race Winner Prediction System
+Tech Stack: Python, Flask, XGBoost, Ergast API
+
+Description:
+- Built a Flask-based web application to predict F1 race winners.
+- Used real-world race data from the Ergast API.
+- Performed feature engineering and preprocessing.
+- Trained XGBoost model with prediction accuracy up to ~65%.
+
+---
+
+5) Smart Article Reader & Q&A Bot
+Tech Stack: OpenAI API, LangChain, Flask, Streamlit
+
+Description:
+- Built a chatbot that reads online articles via URL.
+- Implemented web scraping, text preprocessing, summarization, and Q&A.
+- Designed API-level rate limiting and error handling.
+- Built an interactive UI for seamless user interaction.
+
+---
+
+LEADERSHIP & ACTIVITIES:
+
+Technical Head & Core Committee Member – CSI (Computer Society of India)
+- Led technical teams for workshops, seminars, and conferences.
+- Managed event-level technical planning and execution.
+
+Competitions:
+- Participated in Tantravihar 2024–25 Intercollegiate Project Exhibition.
+- Participated in Codeathon “Stranger Codes” Intercollegiate Coding Competition.
+
+---
+
+CERTIFICATIONS:
+
+- IBM Artificial Intelligence Fundamentals – IBM
+- Learn SQL Using MySQL Database – Udemy
+- Microsoft Office Specialist: Excel 2016 – Microsoft
+- OpenCV Bootcamp – OpenCV University
+- Machine Learning OnRamp – MathWorks
+- Data Visualization using Tableau – Great Learning
+- Spark Basics – Great Learning
+
+---
+
+CAREER INTERESTS:
+- Backend Engineering
+- AI-powered backend systems
+- Scalable API platforms
+- LLM-integrated applications
+- System design and architecture
+
+NOTICE PERIOD:
+2 months (negotiable, buyout possible)
+

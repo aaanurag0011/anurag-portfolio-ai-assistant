@@ -1,0 +1,228 @@
+PROJECTS KNOWLEDGE BASE
+This document contains detailed information about projects built by Anurag Bhardwaj.
+All project details are derived directly from the resume and represent real, implemented systems.
+This file is intended for use in a Retrieval-Augmented Generation (RAG) chatbot.
+
+---
+
+PROJECT 1:
+Project Name:
+Budget Automation & Financial Management System
+
+Project Type:
+Enterprise Backend System / Full-Stack Web Application
+
+Client / Use Case:
+L&T Realty – internal financial operations
+
+Tech Stack:
+Python
+Flask
+MongoDB
+JavaScript
+Tailwind CSS
+OpenPyXL
+Pandas
+
+Project Overview:
+This project is a financial automation platform designed to streamline and centralize budgeting
+and financial workflows across multiple departments in a large organization. The system supports
+role-based access, automated calculations, and real-time reporting.
+
+Key Responsibilities:
+- Designed and developed backend architecture using Flask.
+- Built 50+ RESTful APIs to manage financial workflows.
+- Integrated MongoDB for structured financial data storage.
+- Implemented robust validation and error handling.
+- Automated Excel-based financial reports using OpenPyXL and Pandas.
+- Enabled bulk import and export of financial data with professional formatting.
+
+Core Features:
+- Role-based access control
+- Profit & Loss statement generation
+- Cash flow projections
+- Real-time financial reporting
+- Hierarchical data navigation (Company → Project → Tower)
+- Automated calculations across departments
+
+Scale & Impact:
+- Used across 25+ departments (Capex, Sales, Marketing, Construction, Revenue).
+- Managed 1000+ records per department.
+- Reduced manual financial effort by approximately 80%.
+
+Engineering Focus:
+Backend API design, financial workflow automation, data integrity, scalable data architecture.
+
+---
+
+PROJECT 2:
+Project Name:
+AI-Powered Document Processing & KYC Verification System (Smart Form)
+
+Project Type:
+AI-Enabled Backend System / Document Automation Platform
+
+Tech Stack:
+Python
+OpenAI GPT-4
+LangChain
+Google Vision API
+OpenCV
+AWS
+MongoDB
+python-docx
+pyhtml2pdf
+xlsx-evaluate
+
+Project Overview:
+This project automates document processing and KYC verification using OCR and LLM-based pipelines.
+It extracts, validates, and structures data from identity and utility documents with high accuracy.
+
+Key Responsibilities:
+- Designed an OCR and AI pipeline combining Google Vision API and GPT-4.
+- Implemented image preprocessing using OpenCV for rotation, noise reduction, and enhancement.
+- Integrated LangChain with custom prompt engineering for structured data extraction.
+- Built backend APIs for document upload, processing, and validation.
+- Developed document generation workflows for PDF and Word formats.
+
+Core Features:
+- Automated Aadhaar, PAN, license, and utility bill processing
+- Structured field extraction with validation
+- Dynamic document generation
+- Formula evaluation in Excel-based documents
+- Multi-format output (PDF, Word)
+
+Scale & Impact:
+- Achieved 95%+ accuracy in document data extraction.
+- Enabled intelligent document search across 1000+ records.
+- Reduced manual verification effort significantly.
+
+Engineering Focus:
+LLM integration, OCR accuracy optimization, backend automation, AI-driven data extraction.
+
+---
+
+PROJECT 3:
+Project Name:
+Project Idea Recommendation System
+
+Project Type:
+Machine Learning / Recommendation System
+
+Tech Stack:
+Python
+NLP
+Flask
+React
+Web Scraping
+Cosine Similarity
+
+Project Overview:
+This system provides personalized project recommendations based on user inputs such as category,
+difficulty level, and tech stack. It combines NLP techniques with similarity scoring to rank and
+recommend relevant project ideas.
+
+Key Responsibilities:
+- Collected project data using web scraping techniques.
+- Preprocessed textual data using NLP methods.
+- Implemented cosine similarity for relevance scoring.
+- Built a backend recommendation API using Flask.
+- Integrated a React frontend for dynamic recommendation display.
+
+Core Features:
+- Input-based project recommendation
+- NLP-driven text processing
+- Similarity-based ranking
+- Dynamic project cards
+
+Performance:
+- Achieved approximately 60% recommendation accuracy.
+
+Engineering Focus:
+Recommendation logic, NLP preprocessing, backend API development.
+
+---
+
+PROJECT 4:
+Project Name:
+Formula 1 Race Winner Prediction System
+
+Project Type:
+Machine Learning Prediction System
+
+Tech Stack:
+Python
+Flask
+XGBoost
+Ergast API
+
+Project Overview:
+This project predicts Formula 1 race winners using historical race data. It uses machine learning
+models trained on race statistics and performance features to generate predictions.
+
+Key Responsibilities:
+- Collected race data using the Ergast API.
+- Performed data preprocessing and feature engineering.
+- Trained an XGBoost model for race winner prediction.
+- Built a Flask-based web application for result display.
+
+Core Features:
+- Race data ingestion via public API
+- Feature engineering on race statistics
+- ML-based winner prediction
+- Web interface for prediction output
+
+Performance:
+- Achieved prediction accuracy of up to 65%.
+
+Engineering Focus:
+Machine learning pipelines, feature engineering, API-driven ML systems.
+
+---
+
+PROJECT 5:
+Project Name:
+Smart Article Reader & Q&A Bot
+
+Project Type:
+AI-Powered Chatbot / NLP Application
+
+Tech Stack:
+OpenAI API
+LangChain
+Flask
+Streamlit
+NLP
+Web Scraping
+
+Project Overview:
+This project is a chatbot that reads online articles and allows users to ask questions or request
+summaries. It extracts content from URLs, preprocesses text, and generates intelligent responses.
+
+Key Responsibilities:
+- Implemented web scraping to extract article content.
+- Preprocessed and chunked text for LLM consumption.
+- Integrated OpenAI API via LangChain.
+- Built backend logic for summarization and Q&A.
+- Designed an interactive Streamlit-based UI.
+
+Core Features:
+- URL-based article ingestion
+- Automated summarization
+- Context-aware question answering
+- Rate limiting and error handling
+
+Engineering Focus:
+LLM-based Q&A systems, content preprocessing, API robustness.
+
+---
+
+PROJECT USAGE GUIDELINES FOR LLM:
+This file should be used by the chatbot to answer questions related to:
+- Projects built by Anurag Bhardwaj
+- Technical implementation details
+- Backend responsibilities
+- AI and ML usage
+- System design decisions
+
+The LLM must not invent project details outside this document.
